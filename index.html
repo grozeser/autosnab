@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Подбор упаковок и расчёт закупки по каталогу поставщиков.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>АвтоСнаб — Рабочее место закупщика</title>
+  <link rel="icon" href="src/favicon.svg">
+  <link rel="stylesheet" href="src/basic.css">
+</head>
+<body>
+  <a class="skip" href="#request">Перейти к заявке</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="./" aria-label="АвтоСнаб, главная"><svg aria-hidden="true" width="182" height="38" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 170" fill="#204de3"><g transform="scale(.66)"><path d="m125 9 107 57-50 26L77 35zm-70 39 104 56-34 18L20 66zM15 88l96 53v107L15 194zm120 53 99-53v49l-57 30v23l57-30v34l-99 54z"/></g><g transform="translate(180 32)"><path transform="translate(0 0)" fill-rule="evenodd" d="M0 100 35 6H60L94 100H71L64 80H30L23 100ZM36 62H58L47 29Z"/><path transform="translate(94 0)" fill-rule="evenodd" d="M6 30H43C74 30 74 59 59 64C78 70 73 100 45 100H6ZM25 45V57H41Q53 51 41 45ZM25 71V85H43Q57 78 43 71Z"/><path transform="translate(166 0)" fill-rule="evenodd" d="M2 30H66V47H44V100H24V47H2Z"/><path transform="translate(234 0)" fill-rule="evenodd" d="M40 28C89 28 89 102 40 102C-9 102-9 28 40 28ZM40 45C18 45 18 85 40 85C62 85 62 45 40 45Z"/><path transform="translate(314 0)" fill-rule="evenodd" d="M92 37H70C62 13 27 19 27 53S62 93 70 69H92C83 118 4 114 4 53S83-12 92 37Z"/><path transform="translate(409 0)" fill-rule="evenodd" d="M6 30H26V56H53V30H73V100H53V73H26V100H6Z"/><path transform="translate(488 0)" fill-rule="evenodd" d="M6 52Q10 28 40 28Q69 28 69 55V100H50V93C35 110 3 102 3 80Q3 59 35 58L49 57Q51 44 38 44Q28 44 26 52ZM49 71Q23 70 23 80C23 92 49 90 49 71Z"/><path transform="translate(564 0)" fill-rule="evenodd" d="M73 0V18C51 26 26 15 23 46C34 28 78 32 78 68C78 113 6 116 5 69C3-9 48 15 73 0ZM41 53C19 53 19 86 41 86C63 86 63 53 41 53Z"/></g></svg></a>
+      <nav aria-label="Рабочее место">
+        <a href="#workspace" aria-current="page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5H5v16h14V5h-3M9 3h6v4H9zM8 12h8M8 16h6"/></svg>Закупка</a>
+        <button id="catalog-open" class="nav-button"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Каталог</button>
+      </nav>
+      <button id="new" aria-label="Новая заявка" class="button secondary"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>Новая заявка</button>
+    </div>
+  </header>
+  <main id="workspace">
+    <div class="page-head">
+      <div>
+        <h1>Закупка для кухни</h1>
+        <p>Подбор по 50 предложениям от 5 поставщиков</p>
+      </div>
+<svg class="market" viewBox="0 0 530 208" aria-hidden="true" fill="#eef3ff" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<pattern id="screen" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" stroke="none" fill="currentColor"/></pattern>
+<pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M1 0v6" stroke-width="1.5"/></pattern>
+<g id="loaf"><path d="M0 20C2-9 22-4 30 17C43 48 43 118 36 157Q19 178 1 159Q-7 74 0 20Z"/><path d="M0 20Q5-3 13 3C0 49 6 95 8 153H0Z" fill="url(#screen)" stroke="none"/><path d="M4 42Q13 24 28 24Q22 38 4 42M4 73Q12 56 31 52Q24 68 4 73M4 103Q13 84 32 82Q25 97 4 103" fill="currentColor"/><path d="M21 13l1 2M29 43l-3 2M29 74l-2 2M21 105l-2 2" /></g>
+<g id="tom"><path d="M0 4C-36-14-42 38-15 51C21 67 45 21 24 7Q15-2 0 4Z"/><path d="M-25 16q-10 34 29 38Q-17 42-19 18" fill="url(#lines)" stroke="none"/><path d="M-17 1L-4 4L-6-10L2 1L16-6L9 5L21 10L4 9L0 22L-4 10L-17 15L-9 7Z" fill="currentColor" stroke-width="1"/><path d="M14 15q8 2 7 11" fill="none"/></g>
+<g id="leaf"><path d="M0 100Q-15 91-11 79Q-32 73-22 60Q-38 49-24 38Q-35 22-18 20Q-11-3 5 6Q24-1 22 17Q35 19 24 36Q39 45 23 54Q31 67 12 73Q20 88 0 100Z"/><path d="M0 104Q-3 41 6 17M0 78L-11 63M0 69L13 52M1 52L-12 37M2 42L16 28M3 32L-5 23" fill="none"/><path d="M-5 73L-20 62L-13 57L-23 45L-16 42L-5 54Z" fill="url(#screen)" stroke="none"/></g>
+</defs>
+<path d="M34 185Q209 178 472 183M104 194h285m14 0h22m-381-1h43" fill="none"/>
+<ellipse cx="273" cy="182" rx="183" ry="12" fill="url(#lines)" stroke="none"/>
+<use href="#loaf" transform="translate(78 47) rotate(-26)"/>
+<use href="#loaf" transform="translate(137 15) rotate(-13)"/>
+<use href="#leaf" transform="translate(199 39) rotate(-15)"/>
+<use href="#leaf" transform="translate(249 22) rotate(15)"/>
+<use href="#leaf" transform="translate(285 56) rotate(26)"/>
+<g transform="translate(305 11) rotate(9)">
+<path d="M12 12H47V44C47 56 63 63 63 81V148H-4V81C-4 63 12 57 12 44Z"/><rect x="8" width="43" height="14" rx="4" fill="currentColor"/><path d="M12 21H47M13 44H46M42 49Q57 69 57 79M-3 83H62M-3 92H62" fill="none"/><path d="M10 58Q-2 76 1 115H10Z" fill="url(#lines)" stroke="none"/></g>
+<g transform="translate(352 54) rotate(-7)"><rect width="63" height="100" rx="6"/><path d="M1 13H62M0 22L25 13L44 25H62M25 14V97M8 27V80M31 34H54M31 42H54"/><path d="M0 25L24 16V90H0Z" fill="url(#screen)" stroke="none"/></g>
+<use href="#tom" transform="translate(270 85) rotate(-12)"/>
+<path d="M115 108H344L391 94V161L344 185H115Z" fill="currentColor"/>
+<path d="M112 108H344V140H112ZM112 147H344V185H112ZM344 108L395 92V122L344 140ZM344 147L395 129V163L344 185Z"/>
+<path d="M344 108L395 92V122L344 140ZM344 147L395 129V163L344 185Z" fill="url(#lines)"/>
+<path d="M127 112V180M328 112V180M134 121H179M143 127H166M272 127H301M147 161H228M187 170H274M251 161H313M285 175H319" stroke-width="1.6"/>
+<rect x="195" y="118" width="68" height="11" rx="6" fill="currentColor"/>
+<use href="#tom" transform="translate(116 134) rotate(13)"/>
+<use href="#tom" transform="translate(67 148) rotate(-18) scale(.8)"/>
+<g transform="translate(383 143) rotate(-15)"><path d="M0 0L56 2L83 38H0Z"/><path d="M0 0L-23 14V52L0 38ZM0 38L83 38L60 52H-23Z" fill="url(#screen)"/><circle cx="16" cy="18" r="6"/><circle cx="44" cy="26" r="4"/><circle cx="51" cy="12" r="3"/></g>
+<path d="M47 95l-16-3m23-9L41 70m398 19 19-9m-15 23 19 1M280 26l4-13" fill="none"/>
+</svg>
+    </div>
+    <a id="result-jump" class="result-jump" href="#result-title" hidden></a>
+    <div class="workspace-grid">
+      <section class="composer" aria-labelledby="composer-title">
+        <div class="section-head">
+          <h2 id="composer-title">Что закупаем?</h2>
+          <label class="file-button"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V3m-5 5 5-5 5 5M4 14v6h16v-6"/></svg>Импорт <input id="file" type="file" accept=".csv,.xlsx,.json,text/plain" aria-label="Импорт заявки CSV, XLSX или JSON"></label>
+        </div>
+        <label for="request" class="screen-reader">Что нужно кухне?</label>
+        <textarea id="request" name="request" rows="3" spellcheck="false" aria-describedby="hint" placeholder="Например, 750 г сливочного масла 82,5%"></textarea>
+        <p id="hint" class="hint">Введите товар или список. Для списка посчитаем корзину с доставкой.</p>
+        <div class="primary-actions">
+          <button id="pick" class="button primary"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3a7 7 0 1 0 .1 0M15 15l6 6"/></svg>Подобрать</button>
+          <button id="cart" class="button secondary"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h3l3 12h11l2-8H6M10 20h.1M18 20h.1"/></svg>Корзина</button>
+        </div>
+        <div class="edit-actions">
+          <button id="change" class="text-button">Уточнить заявку</button>
+          <button id="undo" class="text-button" hidden>Отменить правку</button>
+        </div>
+        <div id="recognized" class="recognized" hidden></div>
+        <div class="examples">
+          <p>Примеры заявок</p>
+          <div class="chips">
+            <button data-example="butter" class="chip">Масло 750 г</button>
+            <button data-example="chicken" class="chip">Филе с заменой</button>
+            <button data-example="basket" class="chip">Молоко и яйца</button>
+          </div>
+        </div>
+        <details class="tools">
+          <summary>Работа с таблицами и JSON</summary>
+          <div class="edit-actions">
+            <button id="paste" class="text-button">Проверить вставленную таблицу</button>
+            <button id="batch" class="text-button">Обработать пакет JSON</button>
+            <button id="cloud" class="text-button" hidden>Тест GigaChat</button>
+          </div>
+        </details>
+        <section id="preview" class="preview" aria-label="Предпросмотр импорта" hidden></section>
+      </section>
+      <section class="results" aria-labelledby="result-title">
+        <div class="section-head results-head">
+          <h2 id="result-title" tabindex="-1">Рекомендация</h2>
+          <button id="save" class="button secondary compact" hidden><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Скачать CSV</button>
+          <button id="cancel" class="button secondary compact" hidden>Остановить</button>
+        </div>
+        <p id="status" class="screen-reader" role="status"></p>
+        <div id="result"></div>
+      </section>
+    </div>
+    <footer>Демо-каталог АвтоСнаб · Заказы поставщикам не отправляются</footer>
+  </main>
+  <dialog id="catalog-dialog" aria-labelledby="catalog-title">
+    <div class="section-head">
+      <h2 id="catalog-title">Каталог поставщиков</h2>
+      <button id="catalog-close" class="button secondary compact" aria-label="Закрыть каталог">Закрыть <span aria-hidden="true">×</span></button>
+    </div>
+    <div class="catalog-filters">
+      <label>Товар или код<input id="catalog-search" type="search" autocomplete="off" placeholder="Например, помидоры или P051"></label>
+      <label>Категория<select id="catalog-category"><option value="">Все категории</option></select></label>
+      <label>Поставщик<select id="catalog-supplier"><option value="">Все поставщики</option></select></label>
+    </div>
+    <p id="catalog-count" class="hint" role="status"></p>
+    <p id="catalog-feedback" class="hint" role="status" hidden></p>
+    <div id="catalog-list" class="catalog-list"></div>
+  </dialog>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
+

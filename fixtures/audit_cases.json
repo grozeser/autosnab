@@ -1,0 +1,227 @@
+[
+  {
+    "request": {
+      "request_id": "T01",
+      "text": "Филе грудки куриное охлажденное 25 кг, замороженное нельзя"
+    },
+    "expected": {
+      "request_id": "T01",
+      "status": "no_match",
+      "offer_id": null,
+      "packs": null,
+      "quantity": null,
+      "unit": "kg",
+      "total_rub": null
+    }
+  },
+  {
+    "request": {
+      "request_id": "T02",
+      "text": "Филе грудки куриное охлажденное 10 кг, можно замороженное"
+    },
+    "expected": {
+      "request_id": "T02",
+      "status": "exact",
+      "offer_id": "P062",
+      "packs": 2,
+      "quantity": 10,
+      "unit": "kg",
+      "total_rub": 3600
+    }
+  },
+  {
+    "request": {
+      "request_id": "T03",
+      "text": "Молоко пастеризованное 3,2% 2 л без лактозы"
+    },
+    "expected": {
+      "request_id": "T03",
+      "status": "no_match",
+      "offer_id": null,
+      "packs": null,
+      "quantity": null,
+      "unit": "l",
+      "total_rub": null
+    }
+  },
+  {
+    "request": {
+      "request_id": "T04",
+      "text": "Сливки безлактозные 33% 1 л"
+    },
+    "expected": {
+      "request_id": "T04",
+      "status": "no_match",
+      "offer_id": null,
+      "packs": null,
+      "quantity": null,
+      "unit": "l",
+      "total_rub": null
+    }
+  },
+  {
+    "request": {
+      "request_id": "T05",
+      "text": "Масло сливочное 82,5% 1 кг 200 г"
+    },
+    "expected": {
+      "request_id": "T05",
+      "status": "exact",
+      "offer_id": "P021",
+      "packs": 7,
+      "quantity": 1.26,
+      "unit": "kg",
+      "total_rub": 1323
+    }
+  },
+  {
+    "request": {
+      "request_id": "T06",
+      "text": "Мука пшеничная высшего сорта 2,001 кг"
+    },
+    "expected": {
+      "request_id": "T06",
+      "status": "exact",
+      "offer_id": "P031",
+      "packs": 2,
+      "quantity": 4,
+      "unit": "kg",
+      "total_rub": 268
+    }
+  },
+  {
+    "request": {
+      "request_id": "T07",
+      "text": "Молоко пастеризованное 3.2% 30.001 л"
+    },
+    "expected": {
+      "request_id": "T07",
+      "status": "no_match",
+      "offer_id": null,
+      "packs": null,
+      "quantity": null,
+      "unit": "l",
+      "total_rub": null
+    }
+  },
+  {
+    "request": {
+      "request_id": "T08",
+      "text": "Молоко пастеризованное 3.2% 30 л"
+    },
+    "expected": {
+      "request_id": "T08",
+      "status": "exact",
+      "offer_id": "P012",
+      "packs": 5,
+      "quantity": 30,
+      "unit": "l",
+      "total_rub": 2640
+    }
+  },
+  {
+    "request": {
+      "request_id": "T09",
+      "text": "Сливки молочные 33% 1 л 500 мл"
+    },
+    "expected": {
+      "request_id": "T09",
+      "status": "exact",
+      "offer_id": "P073",
+      "packs": 3,
+      "quantity": 1.5,
+      "unit": "l",
+      "total_rub": 720
+    }
+  },
+  {
+    "request": {
+      "request_id": "T10",
+      "text": "Масло сливочное 82,5% 750г, только по 180 г"
+    },
+    "expected": {
+      "request_id": "T10",
+      "status": "exact",
+      "offer_id": "P021",
+      "packs": 5,
+      "quantity": 0.9,
+      "unit": "kg",
+      "total_rub": 945
+    }
+  },
+  {
+    "request": {
+      "request_id": "T11",
+      "text": "Нужно 45 куриных яиц C1"
+    },
+    "expected": {
+      "request_id": "T11",
+      "status": "exact",
+      "offer_id": "P041",
+      "packs": 5,
+      "quantity": 50,
+      "unit": "pcs",
+      "total_rub": 550
+    }
+  },
+  {
+    "request": {
+      "request_id": "T12",
+      "text": "Мука пшен. в/с 9000г"
+    },
+    "expected": {
+      "request_id": "T12",
+      "status": "exact",
+      "offer_id": "P032",
+      "packs": 1,
+      "quantity": 10,
+      "unit": "kg",
+      "total_rub": 590
+    }
+  },
+  {
+    "request": {
+      "request_id": "T13",
+      "text": "Молоко пастеризованное 3,2% 2 л в стекле"
+    },
+    "expected": {
+      "request_id": "T13",
+      "status": "no_match",
+      "offer_id": null,
+      "packs": null,
+      "quantity": null,
+      "unit": "l",
+      "total_rub": null
+    }
+  },
+  {
+    "request": {
+      "request_id": "T14",
+      "text": "Масло сливочное солёное 82,5% 750 г"
+    },
+    "expected": {
+      "request_id": "T14",
+      "status": "no_match",
+      "offer_id": null,
+      "packs": null,
+      "quantity": null,
+      "unit": "kg",
+      "total_rub": null
+    }
+  },
+  {
+    "request": {
+      "request_id": "T15",
+      "text": "Помидоры черри жёлтые 1 кг"
+    },
+    "expected": {
+      "request_id": "T15",
+      "status": "no_match",
+      "offer_id": null,
+      "packs": null,
+      "quantity": null,
+      "unit": "kg",
+      "total_rub": null
+    }
+  }
+]

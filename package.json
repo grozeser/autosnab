@@ -1,0 +1,15 @@
+{
+  "name": "autosnab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "batch": "node batch.mjs",
+    "audit": "node report.mjs",
+    "verify": "node verify.mjs",
+    "measure": "node measure-intent.mjs",
+    "start": "node serve.mjs",
+    "build": "node build.mjs",
+    "preview": "node serve.mjs --dist"
+  }
+}
